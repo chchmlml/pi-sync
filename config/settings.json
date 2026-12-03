@@ -1,5 +1,5 @@
 {
-  "lastChangelogVersion": "1.6.0",
+  "lastChangelogVersion": "1.7.0",
   "defaultProvider": "deepseek",
   "defaultModel": "deepseek-flash",
   "packages": [
@@ -10,7 +10,10 @@
     "npm:pi-clarify",
     "npm:@narumitw/pi-lsp",
     "git:github.com/johnlindquist/pi-emphasis",
-    "npm:@tintinweb/pi-subagents"
+    "npm:@tintinweb/pi-subagents",
+    "npm:pi-cc-extensions",
+    "npm:pi-opencode-cli-bridge",
+    "npm:visual-explainer"
   ],
   "extensions": [
     "-builtin:mcp"
@@ -18,10 +21,11 @@
   "enabledModels": [
     "deepseek/deepseek-flash",
     "xiaomi/mimo-v2.6-flash",
-    "xiaomi/mimo-v2.6-pro"
+    "xiaomi/mimo-v2.6-pro",
+    "opencode-cli/opencode/mimo-v2.5-free"
   ],
   "defaultThinkingLevel": "medium",
-  "theme": "dark",
+  "theme": "cc-dark-hc",
   "terminal": {
     "showImages": true,
     "showTerminalProgress": true
@@ -31,9 +35,9 @@
     "{\"source\":\"npm:pi-mcp-adapter\",\"scope\":\"user\"}": "7.0.1",
     "{\"source\":\"npm:pi-tasks\",\"scope\":\"user\"}": "0.3.1",
     "{\"source\":\"npm:pi-lens\",\"scope\":\"user\"}": "4.4.8",
-    "{\"source\":\"npm:@narumitw/pi-lsp\",\"scope\":\"user\"}": "0.49.12",
+    "{\"source\":\"npm:@narumitw/pi-lsp\",\"scope\":\"user\"}": "0.49.13",
     "{\"source\":\"npm:pi-memory\",\"scope\":\"user\"}": "0.4.2",
-    "{\"source\":\"npm:pi-cc-extensions\",\"scope\":\"user\"}": "1.0.21",
+    "{\"source\":\"npm:pi-cc-extensions\",\"scope\":\"user\"}": "1.0.24",
     "{\"source\":\"npm:@tintinweb/pi-subagents\",\"scope\":\"user\"}": "0.26.3"
   },
   "editorPaddingX": 1,
