@@ -11,9 +11,9 @@
     "npm:@narumitw/pi-lsp",
     "git:github.com/johnlindquist/pi-emphasis",
     "npm:@tintinweb/pi-subagents",
-    "npm:pi-cc-extensions",
     "npm:pi-opencode-cli-bridge",
-    "npm:visual-explainer"
+    "npm:visual-explainer",
+    "npm:pi-claude-code"
   ],
   "extensions": [
     "-builtin:mcp"
